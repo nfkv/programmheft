@@ -16,3 +16,6 @@ Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzvier
 
 [Kreuzworträtsel](./2025/bilder/kreuzwortraetsel.png)
 
+## 2026
+
+* [Der kleine Berg vor dem Großen](./2026/der_kleine_berg_vor_dem_grossen.md)
