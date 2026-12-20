@@ -19,3 +19,4 @@ Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzvier
 ## 2026
 
 * [Der kleine Berg vor dem Großen](./2026/der_kleine_berg_vor_dem_grossen.md)
+* [Fronleichnam im Frankenjura](./2026/fronleichnam_im_frankenjura.md)
