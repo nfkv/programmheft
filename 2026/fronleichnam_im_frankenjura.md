@@ -7,3 +7,7 @@ Amüsieren konnten sich dann alle gemeinsam am nächsten Tag an der **Roten Wand
 ![Die Gruppe in bester Laune](bilder/IMG_1269.jpg)
 
 Letztendlich kamen wir alle an den grauen Jurakalkwänden voller Löcher, Taschen und Leisten auf unsere Kosten und verbrachten ein paar schöne Tage gemeinsam. Man munkelt, dass auch im Jahr 2027 die Fränkische Schweiz wieder auf dem Programm steht.
+
+```
+Von Lisette
+```
