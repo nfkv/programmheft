@@ -2,9 +2,9 @@
 
 Auch in diesem Jahr haben Mitglieder unserer Klettergruppe ihre Qualifikationen in aufwändigen Lehrgängen weiter ausgebaut. Wir gratulieren ganz herzlich!
 
-### Arne Lemke – Ausbilder*in künstliche Kletteranlagen
+### Arne Lemke und Nina Wyzujak – Ausbilder*in künstliche Kletteranlagen
 
-Arne hat den Lehrgang „Ausbilder*in künstliche Kletteranlagen“ erfolgreich absolviert. Damit ist er qualifiziert, Aus- und Fortbildungen an künstlichen Kletteranlagen wie unserer vereinseigenen Kletterwand in der Sporthalle Nord I durchzuführen – eine wichtige Verstärkung für unseren Nachwuchs und die sichere Betreuung unseres Kletterbetriebs.
+Arne und Nina haben den Lehrgang „Ausbilder*in künstliche Kletteranlagen“ erfolgreich absolviert. Damit sind sie qualifiziert, Aus- und Fortbildungen an künstlichen Kletteranlagen wie unserer vereinseigenen Kletterwand in der Sporthalle Nord I durchzuführen – eine wichtige Verstärkung für unseren Nachwuchs und die sichere Betreuung unseres Kletterbetriebs.
 
 Der Lehrgang umfasst 8 Tage (2 × 4 Tage) mit Praxis und Theorie zu Sicherungstechnik, Sturzpraxis, Methodik und Sicherheit; geprüft werden Können, Sicherungstechnik und eine Lehrprobe. Er ist zugleich der erste Schritt auf dem Weg zum*zur Trainer*in C – Sportklettern.
 
@@ -14,13 +14,13 @@ Dennis hat die Ausbildung „Trainer*in C – Sportklettern Mittelgebirge“ erf
 
 Die Ausbildung Trainer*in C – Sportklettern gliedert sich in die Ausbildung künstliche Kletteranlagen (Teil I und II) und den Mittelgebirgs-Teil, der täglich in wechselnden Klettergebieten stattfindet. Voraussetzung ist unter anderem das Können im Vorstieg bis Schwierigkeitsgrad VI+ (UIAA).
 
-### Ole Hübert – Bergrettungslehrgang
+### Ole Hübert und Johanna Nolte – Fortbildung Ausbilder*in künstliche Kletteranlagen
 
-Ole hat den „Bergrettungslehrgang für Trainer*in C/B“ erfolgreich absolviert. Damit ist er in der behelfsmäßigen Bergrettung geschult und kann im Ernstfall am Fels oder im Gebirge schnell und umsichtig helfen – eine wichtige Qualifikation für die Sicherheit bei unseren gemeinsamen Unternehmungen.
+Ole und Johanna haben an der „Fortbildung Ausbilder*in künstliche Kletteranlagen“ teilgenommen. Die Fortbildung frischt das Wissen rund um das Klettern und Sichern an künstlichen Anlagen auf und bringt es auf den neuesten Stand – ein Gewinn für die sichere Betreuung unseres Kletterbetriebs an der vereinseigenen Wand.
 
-Im Lehrgang werden alle erforderlichen Techniken für die Bergung aus Steilgelände ausgebildet und geübt, ebenso die Erstversorgung von Verunglückten mit den einfachen Mitteln, die im Gebirge zur Verfügung stehen. Zu den Inhalten gehören Körperhub, Express- und Schweizer Flaschenzug, Ablassen von Verletzten, geführtes Abseilen, Seilverlängerung und Prusikverfahren sowie Fallbeispiele im Simulationstraining.
+Im Zentrum stehen Sicherungs- und Sturztraining sowie die Verbesserung des persönlichen Könnens: die eigene Komfortzone erweitern, objektive von subjektiven Gefahren unterscheiden und Stürzen als Teil des Kletterns akzeptieren. Dazu gibt es alle wichtigen Updates zu Sicherungstechnik und Materialkunde im Sportklettern, praxisnahes Training in verschiedenen Situationen und Konstellationen sowie die Übernahme der Inhalte in den eigenen Kursbetrieb.
 
-Alle drei Lehrgänge bedeuten einen großen zeitlichen Einsatz neben Job und Familie. Umso mehr freuen wir uns, dass Arne, Dennis und Ole ihr Wissen künftig in die Klettergruppe einbringen. Herzlichen Glückwunsch und weiter so!
+Die Lehrgänge und Fortbildungen bedeuten einen großen zeitlichen Einsatz neben Job und Familie. Umso mehr freuen wir uns, dass Arne, Nina, Dennis, Ole und Johanna ihr Wissen künftig in die Klettergruppe einbringen. Herzlichen Glückwunsch und weiter so!
 
 Berg frei!
 
