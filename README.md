@@ -18,6 +18,7 @@ Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzvier
 
 ## 2026
 
+* [Petit Mont Blanc – Die Vorgeschichte](./2026/petit_mont_blanc_vorgeschichte.md)
 * [Der kleine Berg vor dem Großen](./2026/der_kleine_berg_vor_dem_grossen.md)
 * [Fronleichnam im Frankenjura](./2026/fronleichnam_im_frankenjura.md)
 * [Unsichtbare Gefahr am Fels und auf der Wiese: Phototoxische Pflanzen](./2026/phototoxische_pflanzen.md)
