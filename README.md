@@ -28,3 +28,11 @@ Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzvier
 * [Absolvierte Lehrgänge 2026](./2026/absolvierte_lehrgaenge_2026.md)
 * [Trainer*in C – Sportklettern Mittelgebirge](./2026/trainer_c_sportklettern_mittelgebirge.md)
 * [Frankenjura gesucht](./2026/frankenjura_gesucht.md)
+
+---
+
+## Impressum
+
+Die Beiträge in diesem Programmheft stammen von Autorinnen und Autoren aus der [Klettergruppe der Naturfreunde Dortmund-Kreuzviertel](https://naturfreunde-kreuzviertel.de/naturfreunde-klettern-dortmund/).
+
+Es gilt das [Impressum der Naturfreunde Dortmund-Kreuzviertel](https://naturfreunde-kreuzviertel.de/impressum/).
