@@ -32,3 +32,6 @@ Auch in diesem Jahr gibt es wieder ein Kreuzworträtsel rund ums Klettern – di
 17. Durchstieg einer Route ohne vorherige Informationen
 19. Bremskraftverstärkungsmodell
 
+```
+Von Finn
+```
