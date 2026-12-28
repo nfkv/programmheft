@@ -25,3 +25,4 @@ Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzvier
 * [Momente der Naturfreunde Dortmund-Kreuzviertel - Klettergruppe](./2026/momente_2026.md)
 * [Entstehungsgeschichte der Kletterwand](./2026/entstehungsgeschichte_kletterwand.md)
 * [Absolvierte Lehrgänge 2026](./2026/absolvierte_lehrgaenge_2026.md)
+* [Trainer*in C – Sportklettern Mittelgebirge](./2026/trainer_c_sportklettern_mittelgebirge.md)
