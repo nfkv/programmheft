@@ -27,3 +27,4 @@ Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzvier
 * [Entstehungsgeschichte der Kletterwand](./2026/entstehungsgeschichte_kletterwand.md)
 * [Absolvierte Lehrgänge 2026](./2026/absolvierte_lehrgaenge_2026.md)
 * [Trainer*in C – Sportklettern Mittelgebirge](./2026/trainer_c_sportklettern_mittelgebirge.md)
+* [Frankenjura gesucht](./2026/frankenjura_gesucht.md)
