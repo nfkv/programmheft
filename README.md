@@ -21,6 +21,6 @@ Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzvier
 * [Der kleine Berg vor dem Großen](./2026/der_kleine_berg_vor_dem_grossen.md)
 * [Fronleichnam im Frankenjura](./2026/fronleichnam_im_frankenjura.md)
 * [Unsichtbare Gefahr am Fels und auf der Wiese: Phototoxische Pflanzen](./2026/phototoxische_pflanzen.md)
-* [Kreuzworträtsel](./2026/kreuzwortraetsel.md)
+<!-- * [Kreuzworträtsel](./2026/kreuzwortraetsel.md) -->
 * [Momente der Naturfreunde Dortmund-Kreuzviertel - Klettergruppe](./2026/momente_2026.md)
 * [Entstehungsgeschichte der Kletterwand](./2026/entstehungsgeschichte_kletterwand.md)
