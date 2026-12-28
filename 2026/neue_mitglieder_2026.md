@@ -12,6 +12,8 @@ Auch in diesem Jahr freut sich unsere Klettergruppe über Zuwachs: Sieben neue M
 * Burkhard Krause
 * Samia Sophie Timpte
 
+![Samia Sophie Timpte](bilder/samia_sophie_timpte.jpg)
+
 Ob am Fels in den Mittelgebirgen, an der Halle oder bei unseren geselligen Treffen – wir freuen uns, euch künftig regelmäßig in der Gruppe zu sehen. 
 
 Herzlich willkommen!
