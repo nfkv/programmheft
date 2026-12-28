@@ -23,3 +23,4 @@ Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzvier
 * [Unsichtbare Gefahr am Fels und auf der Wiese: Phototoxische Pflanzen](./2026/phototoxische_pflanzen.md)
 * [Kreuzworträtsel](./2026/kreuzwortraetsel.md)
 * [Naturfreunde Dortmund-Kreuzviertel - Klettergruppe](./2026/momente_2026.md)
+* [Entstehungsgeschichte der Kletterwand](./2026/entstehungsgeschichte_kletterwand.md)
