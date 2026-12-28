@@ -2,6 +2,20 @@
 
 Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzviertel und Nord.
 
+## 2026
+
+* [Petit Mont Blanc – Die Vorgeschichte](./2026/petit_mont_blanc_vorgeschichte.md)
+* [Der kleine Berg vor dem Großen](./2026/der_kleine_berg_vor_dem_grossen.md)
+* [Fronleichnam im Frankenjura](./2026/fronleichnam_im_frankenjura.md)
+* [Unsichtbare Gefahr am Fels und auf der Wiese: Phototoxische Pflanzen](./2026/phototoxische_pflanzen.md)
+<!-- * [Kreuzworträtsel](./2026/kreuzwortraetsel.md) -->
+* [Momente der Naturfreunde Dortmund-Kreuzviertel - Klettergruppe](./2026/momente_2026.md)
+* [Entstehungsgeschichte der Kletterwand](./2026/entstehungsgeschichte_kletterwand.md)
+* [Absolvierte Lehrgänge 2026](./2026/absolvierte_lehrgaenge_2026.md)
+* [Trainer*in C – Sportklettern Mittelgebirge](./2026/trainer_c_sportklettern_mittelgebirge.md)
+* [Frankenjura gesucht](./2026/frankenjura_gesucht.md)
+
+
 ## 2025
 
 * [Flinta Klettern im Ith](./2025/flinta_klettern_ith.md)
@@ -16,18 +30,6 @@ Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzvier
 
 [Kreuzworträtsel](./2025/bilder/kreuzwortraetsel.png)
 
-## 2026
-
-* [Petit Mont Blanc – Die Vorgeschichte](./2026/petit_mont_blanc_vorgeschichte.md)
-* [Der kleine Berg vor dem Großen](./2026/der_kleine_berg_vor_dem_grossen.md)
-* [Fronleichnam im Frankenjura](./2026/fronleichnam_im_frankenjura.md)
-* [Unsichtbare Gefahr am Fels und auf der Wiese: Phototoxische Pflanzen](./2026/phototoxische_pflanzen.md)
-<!-- * [Kreuzworträtsel](./2026/kreuzwortraetsel.md) -->
-* [Momente der Naturfreunde Dortmund-Kreuzviertel - Klettergruppe](./2026/momente_2026.md)
-* [Entstehungsgeschichte der Kletterwand](./2026/entstehungsgeschichte_kletterwand.md)
-* [Absolvierte Lehrgänge 2026](./2026/absolvierte_lehrgaenge_2026.md)
-* [Trainer*in C – Sportklettern Mittelgebirge](./2026/trainer_c_sportklettern_mittelgebirge.md)
-* [Frankenjura gesucht](./2026/frankenjura_gesucht.md)
 
 ---
 
