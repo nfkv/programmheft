@@ -14,6 +14,7 @@ Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzvier
 * [Absolvierte Lehrgänge 2026](./2026/absolvierte_lehrgaenge_2026.md)
 * [Trainer*in C – Sportklettern Mittelgebirge](./2026/trainer_c_sportklettern_mittelgebirge.md)
 * [Frankenjura gesucht](./2026/frankenjura_gesucht.md)
+* [Neue Vereinsmitglieder der Klettergruppe 2026](./2026/neue_mitglieder_2026.md)
 
 
 ## 2025
@@ -29,6 +30,8 @@ Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzvier
 * [Team Gourmet](./2025/gourmet.md)
 
 [Kreuzworträtsel](./2025/bilder/kreuzwortraetsel.png)
+
+
 
 
 ---
