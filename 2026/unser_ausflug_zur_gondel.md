@@ -9,5 +9,5 @@ Wir haben im Aostatal einen Gondeltag gemacht. Erst sind wir mit dem Bus ins Tal
 ![Drei Gondeln vor dem Mont-Blanc-Massiv](bilder/gondel_3.jpg)
 
 ```
-Von Hella
+Von Hella (10 Jahre)
 ```
