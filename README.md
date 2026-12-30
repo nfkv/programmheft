@@ -1,6 +1,6 @@
 # Programmheft Naturfreunde Dortmund-Kreuzviertel und Dortmund Nord
 
-Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzviertel und Nord.
+Beiträge in den Programmheften der Naturfreunde Klettergruppen aus den Ortsgruppen Dortmund-Kreuzviertel und Dortmund Nord.
 
 ## 2026
 
