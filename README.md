@@ -15,6 +15,7 @@ Beiträge in den Programmheften der Klettergruppen aus den Ortsgruppen Kreuzvier
 * [Trainer*in C – Sportklettern Mittelgebirge](./2026/trainer_c_sportklettern_mittelgebirge.md)
 * [Frankenjura gesucht](./2026/frankenjura_gesucht.md)
 * [Neue Vereinsmitglieder der Klettergruppe 2026](./2026/neue_mitglieder_2026.md)
+* [Unser Ausflug zur Gondel](./2026/unser_ausflug_zur_gondel.md)
 
 
 ## 2025
